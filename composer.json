@@ -1,0 +1,57 @@
+{
+    "name": "groupesti/laravel-twilio",
+    "description": "Intégration Twilio pour Laravel : messagerie SMS/MMS, appels vocaux, médias, TOTP, webhooks signés et audit.",
+    "keywords": [
+        "laravel",
+        "twilio",
+        "sms",
+        "mms",
+        "voice",
+        "webhook",
+        "totp"
+    ],
+    "type": "library",
+    "license": "proprietary",
+    "authors": [
+        {
+            "name": "Groupe STI",
+            "email": "dev@groupesti.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/contracts": "^12.0",
+        "illuminate/database": "^12.0",
+        "illuminate/http": "^12.0",
+        "illuminate/support": "^12.0",
+        "twilio/sdk": "^8.3"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.18",
+        "orchestra/testbench": "^10.0",
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Twilio\\": "src/",
+            "Twilio\\Database\\Factories\\": "database/factories/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Twilio\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Twilio\\Providers\\TwilioServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
